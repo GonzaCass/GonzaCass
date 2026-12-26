@@ -16,18 +16,6 @@
 
 <br />
 
-### ⚡ Sobre mí
-
-Hola, soy **Gonzalo Castro** (`@GonzaCass`), desarrollador desde **Argentina** 🇦🇷.  
-Me apasiona crear **herramientas nativas, livianas y portables** — principalmente en **Rust** — que reemplazan software pesado o dependiente de la nube por alternativas **local-first**, rápidas y transparentes.
-
-- 🦀 **Ecosistema Lapi**: una suite completa de utilidades nativas para Windows, Android y robótica doméstica, sin bloat ni telemetría.
-- 🎮 **Handhelds & Preservación**: herramientas para **Steam Deck**, launchers portables de ports de PC y servidores retro en **Docker** (Diablo II, RE Outbreak, PES6).
-- 🤖 **Local-First & Hardware**: control local de aspiradoras robot con mapas **LiDAR 2D** y manejo en tiempo real sin depender de servidores externos.
-- 🛠️ **Windows Internals**: diagnóstico en vivo, reparación de sistema, seguridad reversible y generación verificada de ISOs.
-
----
-
 ## 🧰 The Lapi Suite
 
 <div align="center">
@@ -74,8 +62,7 @@ Me apasiona crear **herramientas nativas, livianas y portables** — principalme
 ## 📊 Actividad en GitHub
 
 <div align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=GonzaCass&show_icons=true&hide_border=true&bg_color=0c0f14&title_color=f97316&icon_color=38bdf8&text_color=c9d1d9&ring_color=f97316" alt="GonzaCass GitHub Stats" />
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GonzaCass&layout=compact&hide_border=true&bg_color=0c0f14&title_color=38bdf8&text_color=c9d1d9&langs_count=6" alt="Top Languages" />
+  <img src="./assets/github-stats.svg" alt="GonzaCass GitHub Stats & Top Languages" width="100%" />
 </div>
 
 <br />
